@@ -3,31 +3,22 @@
 ## Screenshots
 
 ### 1. Login Page
-![Login Page](screenshots/login.png)
+![Login Page](img/login.png)
 
 ### 2. Welcome Page
-![Welcome Page](screenshots/welcome.png)
+![Welcome Page](img/welcome.png)
 
 ### 3. Todo List
-![Todo List](screenshots/todo-list.png)
+![Todo List](img/todo-list.png)
 
 ### 4. Movie Page
-![Movie Page](screenshots/movie.png)
+![Movie Page](img/movie.png)
 
 ### 5. Popular Movies
-![Popular Movies1](screenshots/popular-movies1.png)
+![Popular Movies](img/popular-movies.png)
 
 ### 6. Romance
-![Romance1](screenshots/romance1.png)
+![Romance](img/romance.png)
 
 ### 7. Comedy
-![Comedy1](screenshots/comedy1.png)
-
-### 8. Popular Movies
-![Popular Movies2](screenshots/popular-movies2.png)
-
-### 9. Romance
-![Romance2](screenshots/romance2.png)
-
-### 10. Comedy
-![Comedy2](screenshots/comedy2.png)
+![Comedy](img/comedy.png)
