@@ -15,10 +15,20 @@
 ![Movie Page](img/movie.png)
 
 ### 5. Popular Movies
-![Popular Movies](img/popular-movies.png)
+![Popular Movies1](img/popular-movies1.png)
 
-### 6. Romance
-![Romance](img/romance.png)
+### 6. Popular Movies
+![Popular Movies2](img/popular-movies2.png)
 
-### 7. Comedy
-![Comedy](img/comedy.png)
+### 7. Romance
+![Romance1](img/romance1.png)
+
+### 8. Romance
+![Romance2](img/romance2.png)
+
+### 9. Comedy
+![Comedy1](img/comedy1.png)
+
+### 10. Comedy
+![Comedy2](img/comedy2.png)
+
